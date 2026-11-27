@@ -1,8 +1,6 @@
 
 2009: AMAS09_Sommer: non-final title in PDF 
 
-2009: https://link.springer.com/chapter/10.1007/978-3-540-85640-5_22
-
 2009: https://link.springer.com/chapter/10.1007/978-3-540-79142-3_24 
 
 2007: https://link.springer.com/chapter/10.1007/BFb0112978
