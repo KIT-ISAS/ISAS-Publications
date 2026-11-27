@@ -56,7 +56,7 @@
 <td><div class="balken-article"></div>
 </td>
 <td> <i>Marcel Reith-Braun, Felix Kronenwett, Preetham Suresh, Georg Maier, Harald Kruggel-Emden, Thomas Längle, Jürgen Beyerer, Florian Pfaff, Uwe D. Hanebeck</i>,</br> <b>Breaking the Pneumatic Barrier: Optimal Control of Mechanically Actuated 2D Grids for High-Throughput, Energy-Efficient Sensor-Based Sorting</b>,</br>Sensors, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('Sensors2026_Reith-Braun','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://www.mdpi.com/1424-8220/26/21/7030" target="_blank">URL</a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('Sensors2026_Reith-Braun','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/Sensors2026_Reith-Braun.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a> <a href="https://www.mdpi.com/1424-8220/26/21/7030" target="_blank">URL</a></p>
 </td>
 </tr>
 <tr id="bib_Sensors2026_Reith-Braun" class="bibtex noshow"><td></td>
@@ -72,7 +72,8 @@ NUMBER = {21},
 ARTICLE-NUMBER = {7030},
 URL = {https://www.mdpi.com/1424-8220/26/21/7030},
 ISSN = {1424-8220},
-DOI = {10.3390/s26217030}
+DOI = {10.3390/s26217030}, 
+pdf = {Sensors2026_Reith-Braun.pdf}, 
 }
 </pre>
 </td>
@@ -148,7 +149,7 @@ DOI = {10.3390/s26217030}
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Leon Winheim, Markus Walker, Uwe D. Hanebeck</i>,</br> <b>Stick-Breaking Bayesian Mixture Density Networks for Multimodal Probabilistic Regression</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Winheim','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Winheim','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Winheim.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Winheim" class="bibtex noshow"><td></td>
@@ -161,6 +162,7 @@ DOI = {10.3390/s26217030}
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+	pdf = {SDF26_Winheim.pdf},
 }
 </pre>
 </td>
@@ -170,7 +172,7 @@ DOI = {10.3390/s26217030}
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Daniel Frisch, Joshua Gehlen, Uwe D. Hanebeck</i>,</br> <b>Learning Low-Rank Tensor Representations of Transition Densities for Prediction</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Frisch','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Frisch','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Frisch.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Frisch" class="bibtex noshow"><td></td>
@@ -183,6 +185,7 @@ DOI = {10.3390/s26217030}
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+	pdf = {SDF26_Frisch.pdf},
 }
 </pre>
 </td>
@@ -192,7 +195,7 @@ DOI = {10.3390/s26217030}
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Joshua Gehlen, Daniel Frisch, Felix Govaers, Uwe D. Hanebeck, Wolfgang Koch</i>,</br> <b>On Constructing a Low-Rank Approximation of a Density</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Gehlen','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Gehlen','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Gehlen.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Gehlen" class="bibtex noshow"><td></td>
@@ -205,6 +208,7 @@ DOI = {10.3390/s26217030}
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+	pdf = {SDF26_Gehlen.pdf},
 }
 </pre>
 </td>
@@ -214,7 +218,7 @@ DOI = {10.3390/s26217030}
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Ali Darijani, Benedikt Stratmann, Uwe D. Hanebeck, Ratan Bahadur Thapa, Jürgen Beyerer, Nehal Atef Afifi, Luisa Hoffmann, Michael Heizmann</i>,</br> <b>Closed-Form Gaussian Mixture Representations of d-Dimensional Triangulated Domains</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Darijani','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Darijani','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Darijani.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Darijani" class="bibtex noshow"><td></td>
@@ -227,6 +231,7 @@ DOI = {10.3390/s26217030}
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+	pdf = {SDF26_Darijani.pdf},
 }
 </pre>
 </td>
@@ -800,7 +805,7 @@ DOI = {10.3390/s26217030}
 <tr id="SBSC26_Reith-Braun" class="entry">
 <td><div class="balken-inproceedings"></div>
 </td>
-<td> <i>Marcel Reith-Braun, Georg Maier, Harald Kruggel-Emden, Thomas Längle, Jürgen Beyerer, Florian Pfaff, Kevin Liang, Uwe D. Hanebeck</i>,</br> <b>Breaking the Pneumatic Barrier: Mechanically Actuated 2D Grids for High-throughput, Energy-Efficient Sensor-based Sorting</b>,</br>Proceedings of the 11th Sensor-Based Sorting &amp; Control Conference (SBSC 2026), Aachen, Germany, March, 2026.
+<td> <i>Marcel Reith-Braun, Georg Maier, Harald Kruggel-Emden, Thomas Längle, Jürgen Beyerer, Florian Pfaff, Uwe D. Hanebeck</i>,</br> <b>Breaking the Pneumatic Barrier: Mechanically Actuated 2D Grids for High-throughput, Energy-Efficient Sensor-based Sorting</b>,</br>11th Sensor-Based Sorting &amp; Control Conference (SBSC 2026), Aachen, Germany, March, 2026.
 <p class="infolinks"> <a href="javascript:toggleInfo('SBSC26_Reith-Braun','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SBSC26_Reith-Braun.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
 </td>
 </tr>
@@ -810,8 +815,8 @@ DOI = {10.3390/s26217030}
 @inproceedings{SBSC26_Reith-Braun,
 	address = {Aachen, Germany},
 	title = {Breaking the {Pneumatic} {Barrier}: {Mechanically} {Actuated} {2D} {Grids} for {High}-throughput, {Energy}-{Efficient} {Sensor}-based {Sorting}},
-	booktitle = {Proceedings of the 11th Sensor-Based Sorting \&amp; Control Conference (SBSC 2026)},
-	author = {Marcel Reith-Braun and Georg Maier and Harald Kruggel-Emden and Thomas Längle and Jürgen Beyerer and Florian Pfaff and Kevin Liang and Uwe D. Hanebeck},
+	booktitle = {11th Sensor-Based Sorting \&amp; Control Conference (SBSC 2026)},
+	author = {Marcel Reith-Braun and Georg Maier and Harald Kruggel-Emden and Thomas Längle and Jürgen Beyerer and Florian Pfaff and Uwe D. Hanebeck},
 	month = mar,
 	year = {2026},
 	pdf = {SBSC26_Reith-Braun.pdf}, 
@@ -13752,7 +13757,7 @@ Simulations</b>,</br>arXiv preprint: Human-Computer Interaction (cs.HC), Februar
 <td><div class="balken-article"></div>
 </td>
 <td> <i>Frederik Beutler, Marco F. Huber, Uwe D. Hanebeck</i>,</br> <b>Probabilistic Instantaneous Model-Based Signal Processing applied to Localization and Tracking</b>,</br>Robotics and Autonomous Systems, 57(3):249–258, March, 2009.
-<p class="infolinks"> <a href="javascript:toggleInfo('MFI09_Beutler','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://linkinghub.elsevier.com/retrieve/pii/S0921889008001644" target="_blank">URL</a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('MFI09_Beutler','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/MFI09_Beutler.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a> <a href="https://linkinghub.elsevier.com/retrieve/pii/S0921889008001644" target="_blank">URL</a></p>
 </td>
 </tr>
 <tr id="bib_MFI09_Beutler" class="bibtex noshow"><td></td>
@@ -13769,6 +13774,7 @@ Simulations</b>,</br>arXiv preprint: Human-Computer Interaction (cs.HC), Februar
 	month = mar,
 	doi = {10.1016/j.robot.2008.10.013},
 	url = {https://linkinghub.elsevier.com/retrieve/pii/S0921889008001644},
+	pdf = {MFI09_Beutler.pdf},
 }
 </pre>
 </td>
@@ -13890,7 +13896,7 @@ Simulations</b>,</br>arXiv preprint: Human-Computer Interaction (cs.HC), Februar
 <td><div class="balken-incollection"></div>
 </td>
 <td> <i>Oliver C. Schrempf, Uwe D. Hanebeck</i>,</br> <b>Dirac Mixture Approximation for Nonlinear Stochastic Filtering</b>,</br>Informatics in Control, Automation and Robotics — Selected Papers from the International Conference on Informatics in Control, Automation and Robotics 2007, 24:287–300, Springer, Lecture Notes in Electrical Engineering, September, 2008.
-<p class="infolinks"> <a href="javascript:toggleInfo('LNEE_ICINCO08_Schrempf','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://link.springer.com/10.1007/978-3-540-85640-5_22" target="_blank">URL</a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('LNEE_ICINCO08_Schrempf','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/LNEE_ICINCO08_Schrempf.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a> <a href="https://link.springer.com/10.1007/978-3-540-85640-5_22" target="_blank">URL</a></p>
 </td>
 </tr>
 <tr id="bib_LNEE_ICINCO08_Schrempf" class="bibtex noshow"><td></td>
@@ -13909,6 +13915,7 @@ Simulations</b>,</br>arXiv preprint: Human-Computer Interaction (cs.HC), Februar
 	month = sep,
 	doi = {10.1007/978-3-540-85640-5_22},
 	url = {https://link.springer.com/10.1007/978-3-540-85640-5_22},
+	pdf = {LNEE_ICINCO08_Schrempf.pdf},
 }
 </pre>
 </td>
