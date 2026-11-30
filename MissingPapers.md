@@ -1,35 +1,33 @@
 
-2009: AMAS09_Sommer: non-final title in PDF 
+AMAS09_Sommer: non-final title in PDF 
 
-2009: https://link.springer.com/chapter/10.1007/978-3-540-79142-3_24 
+AMS03_Roessler https://link.springer.com/chapter/10.1007/978-3-642-18986-9_21
 
-2007: https://link.springer.com/chapter/10.1007/BFb0112978
+Habil02_Hanebeck: Nonlinear Methods for State Estimation in Stochastic Dynamic Systems — A Concise Introduction 
 
-2003: https://link.springer.com/chapter/10.1007/978-3-642-18986-9_21
+AMS00_Briechle https://link.springer.com/chapter/10.1007/978-3-642-59576-9_20
 
-2000: https://link.springer.com/chapter/10.1007/978-3-642-59576-9_20
+Robotik00_Hanebeck https://www.tib.eu/de/suchen/id/BLCP:CN035163165/Modulare-Radsatzsysteme-fur-omnidirektionale-mobile
 
-1999: https://link.springer.com/chapter/10.1007/978-3-642-59708-4_20
+RAAD00_Saldic: Nihad Šaldić and Uwe D. Hanebeck and Günther Schmidt: Modular Wheel Systems for Omnidirectional Service Robots 
 
-1998: https://link.springer.com/chapter/10.1007/978-3-642-60043-2_20
+AMS99_Briechle https://link.springer.com/chapter/10.1007/978-3-642-59708-4_20
 
-1996: https://link.springer.com/chapter/10.1007/978-3-642-80324-6_29
+AMS98_Furtwaengler https://link.springer.com/chapter/10.1007/978-3-642-60043-2_20
 
-1995: https://link.springer.com/chapter/10.1007/978-3-642-80064-1_17
+ISER98_Hanebeck https://link.springer.com/chapter/10.1007/BFb0112978
 
-2000: https://www.tib.eu/de/suchen/id/BLCP:CN035163165/Modulare-Radsatzsysteme-fur-omnidirektionale-mobile
+ROMAN98_Schmidt: Aspects of Human–Robot–Communication for a Semi–autonomous Robotic Assistant for the Health Care Environment
 
-2002: Hanebeck: Nonlinear Methods for State Estimation in Stochastic Dynamic Systems — A Concise Introduction 
+IARP97_Hanebeck: A Mobile Service Robot for the Hospital and Home Environment 
 
-2000: Nihad Šaldić and Uwe D. Hanebeck and Günther Schmidt: Modular Wheel Systems for Omnidirectional Service Robots 
+AMS96_Daxwanger https://link.springer.com/chapter/10.1007/978-3-642-80324-6_29
 
-1998: Schmidt, Hanebeck: Aspects of Human–Robot–Communication for a Semi–autonomous Robotic Assistant for the Health Care Environment
+AMS95_Hanebeck https://link.springer.com/chapter/10.1007/978-3-642-80064-1_17
 
-1997: Schmidt, Hanebeck, Fischer: A Mobile Service Robot for the Hospital and Home Environment 
+TELEMAN95_Maier: Fuzzy Guidance of Omnidirectional Mobile Robots Including Sensor–Based Obstacle Avoidance 
 
-1995: Maier, Hanebeck: Fuzzy Guidance of Omnidirectional Mobile Robots Including Sensor–Based Obstacle Avoidance 
+IRS95_Hanebeck: https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780444822505500013
 
-1994: Hanebeck, Schmidt: A new high Performance Multisonar System for Fast Mobile Robot Applications
-
-1994: Hanebeck, Schmidt: Optimization of Fuzzy Networks via Genetic Algorithms
+ICONIP94_Hanebeck, EUFIT94_Hanebeck: Optimization of Fuzzy Networks via Genetic Algorithms
 
