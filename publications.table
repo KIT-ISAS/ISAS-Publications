@@ -149,7 +149,7 @@ pdf = {Sensors2026_Reith-Braun.pdf},
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Leon Winheim, Markus Walker, Uwe D. Hanebeck</i>,</br> <b>Stick-Breaking Bayesian Mixture Density Networks for Multimodal Probabilistic Regression</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Winheim','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Winheim.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Winheim','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Winheim.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a> <font color="red"><b>Winner Best Paper Award, 3rd Place</b> <a href="https://isas.iar.kit.edu/pdf/award/SDF26_Best_Paper_Award_3rd_Place.pdf" target="_blank">Certificate (PDF)</a></font></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Winheim" class="bibtex noshow"><td></td>
@@ -162,6 +162,7 @@ pdf = {Sensors2026_Reith-Braun.pdf},
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+    annote = {&lt;b&gt;Winner Best Paper Award, 3rd Place&lt;/b&gt; &lt;a href="https://isas.iar.kit.edu/pdf/award/SDF26_Best_Paper_Award_3rd_Place.pdf" target="_blank"&gt;Certificate (PDF)&lt;/a&gt;},
 	pdf = {SDF26_Winheim.pdf},
 }
 </pre>
@@ -218,7 +219,7 @@ pdf = {Sensors2026_Reith-Braun.pdf},
 <td><div class="balken-inproceedings"></div>
 </td>
 <td> <i>Ali Darijani, Benedikt Stratmann, Uwe D. Hanebeck, Ratan Bahadur Thapa, Jürgen Beyerer, Nehal Atef Afifi, Luisa Hoffmann, Michael Heizmann</i>,</br> <b>Closed-Form Gaussian Mixture Representations of d-Dimensional Triangulated Domains</b>,</br>18th Symposium Sensor Data Fusion: Trends, Solutions, Applications (SDF 2026), Bonn, Germany, November, 2026.
-<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Darijani','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Darijani.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a></p>
+<p class="infolinks"> <a href="javascript:toggleInfo('SDF26_Darijani','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a> <a href="https://isas.iar.kit.edu/pdf/SDF26_Darijani.pdf" target="_blank"><img src="https://isas.iar.kit.edu/img/PDF.png" alt="PDF" /></a> <font color="red"><b>Winner Best Paper Award, 1st Place</b> <a href="https://isas.iar.kit.edu/pdf/award/SDF26_Best_Paper_Award_1st_Place.pdf" target="_blank">Certificate (PDF)</a></font></p>
 </td>
 </tr>
 <tr id="bib_SDF26_Darijani" class="bibtex noshow"><td></td>
@@ -231,6 +232,7 @@ pdf = {Sensors2026_Reith-Braun.pdf},
 	address = {Bonn, Germany},
 	month = nov,
 	year = {2026},
+    annote = {&lt;b&gt;Winner Best Paper Award, 1st Place&lt;/b&gt; &lt;a href="https://isas.iar.kit.edu/pdf/award/SDF26_Best_Paper_Award_1st_Place.pdf" target="_blank"&gt;Certificate (PDF)&lt;/a&gt;},
 	pdf = {SDF26_Darijani.pdf},
 }
 </pre>
