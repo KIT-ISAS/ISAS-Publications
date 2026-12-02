@@ -1,4 +1,33 @@
 <table id="qs_table" border="1"><tbody>
+<tr class="year"><td></td><td><a name="2027"></a>2027</td></tr>
+<tr id="AAAI27_Zhou" class="entry">
+<td><div class="balken-article"></div>
+</td>
+<td> <i>Jiachen Zhou, Simon Klaus, Uwe D. Hanebeck</i>,</br> <b>Recursive Bayesian Filtering with Normalizing Flows via Velocity Projection</b>,</br>Proceedings of the AAAI Conference on Artificial Intelligence, Montreal, Canada, March, 2027.
+<p class="infolinks"> <a href="javascript:toggleInfo('AAAI27_Zhou','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
+</td>
+</tr>
+<tr id="bib_AAAI27_Zhou" class="bibtex noshow"><td></td>
+<td><b>BibTeX</b>:
+<pre>
+@article{AAAI27_Zhou,
+title={Recursive Bayesian Filtering with Normalizing Flows via Velocity Projection},
+volumex={},
+numberx={},
+journal={Proceedings of the AAAI Conference on Artificial Intelligence}, 
+address={Montreal, Canada},
+author={Jiachen Zhou, Simon Klaus and Uwe D. Hanebeck},
+year={2027},
+month=mar,
+pagesx={},
+urlx={},
+DOIx={},
+pdfx={},
+}
+</pre>
+</td>
+</tr>
+
 <tr class="year"><td></td><td><a name="2026"></a>2026</td></tr>
 <tr id="Measurement2026_SonglinLi" class="entry">
 <td><div class="balken-article"></div>
