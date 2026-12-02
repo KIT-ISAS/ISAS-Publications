@@ -3,7 +3,7 @@
 <tr id="AAAI27_Zhou" class="entry">
 <td><div class="balken-article"></div>
 </td>
-<td> <i>Jiachen Zhou, Simon Klaus, Uwe D. Hanebeck</i>,</br> <b>Recursive Bayesian Filtering with Normalizing Flows via Velocity Projection</b>,</br>Proceedings of the AAAI Conference on Artificial Intelligence, Montreal, Canada, March, 2027.
+<td> <i>Jiachen Zhou, Simon Klaus, Uwe D. Hanebeck</i>,</br> <b>Recursive Bayesian Filtering with Normalizing Flows via Velocity Projection</b>,</br>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, February, 2027.
 <p class="infolinks"> <a href="javascript:toggleInfo('AAAI27_Zhou','bibtex')"><img src="https://isas.iar.kit.edu/img/BibTeX.png" alt="BibTeX" /></a></p>
 </td>
 </tr>
@@ -14,11 +14,11 @@
 title={Recursive Bayesian Filtering with Normalizing Flows via Velocity Projection},
 volumex={},
 numberx={},
-journal={Proceedings of the AAAI Conference on Artificial Intelligence}, 
-address={Montreal, Canada},
+journal={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)}, 
+address={Montréal, Canada},
 author={Jiachen Zhou, Simon Klaus and Uwe D. Hanebeck},
 year={2027},
-month=mar,
+month=feb,
 pagesx={},
 urlx={},
 DOIx={},
